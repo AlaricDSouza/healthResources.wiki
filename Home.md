@@ -10,7 +10,11 @@
 
 **Planet Fitness**
 
-Planet Fitness has a free promotion from now until August 31st!
+Description: Free membership to Planet Fitness
+
+Time: until August 31st
+
+[Registration Link](https://www.planetfitness.com/summerpass/registration)
 
 Eligibility: Teens (age 14-19)
 
@@ -19,6 +23,13 @@ Locations:
 2. [90 River St, Mattapan, MA 02126](https://goo.gl/maps/4ey6NCkoA1eb7XdS9?coh=178573&entry=tt) (4 miles from DotHouse)
 
 
+**Boston Parks Summer Fitness Series**
+
+Description: Free outdoor exercise classes
+
+Time: June 5 to October 1
+
+Location: [Lots of places!](https://www.bostoncentral.com/events/fitness/p42150.php)
 
 
 
