@@ -2,6 +2,16 @@
 
 ## Food Resources
 
+
+
 ## Exercise Resources
 
-## Apps and Videos
+### Free Gym and Workout
+
+**Planet Fitness**
+Location: 
+
+
+### Classes
+
+### Exercise Apps and Videos
