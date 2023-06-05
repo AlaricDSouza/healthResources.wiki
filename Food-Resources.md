@@ -14,63 +14,89 @@ Times/locations: Please check website for most up-to-date information
    - Location: [150 AMERICAN LEGION HIGHWAY](https://goo.gl/maps/PzoaFof2ccT9aDXDA)
    - Time: 2:00PM - 4:00PM
 
-**LENA PARK CC**
-Location: [150 AMERICAN LEGION HIGHWAY](https://goo.gl/maps/PzoaFof2ccT9aDXDA)
-Time: 2:00PM - 4:00PM
-
 ### Wednesday
-- VIETAID - 42 CHARLES STREET, 4:00PM - 5:00PM
+1. **VIETAID**
+   - Location: 42 CHARLES STREET
+   - Time: 4:00PM - 5:00PM
 
 ### Thursday
-- HARVARD STREET HEALTH CENTER (alternating weeks) - 632 BLUE HILL AVENUE, 2:00PM - 3:30PM
-- UPHAM’S CORNER HEALTH CENTER - 500 COLUMBIA ROAD, 2:00PM - 4:00PM
+1. **HARVARD STREET HEALTH CENTER**
+   - Location: 632 BLUE HILL AVENUE
+   - Time: 2:00PM - 3:30PM (alternating weeks)
+2. **UPHAM’S CORNER HEALTH CENTER**
+   - Location: 500 COLUMBIA ROAD
+   - Time: 2:00PM - 4:00PM
 
 ### Friday
-FIRST PARISH CHURCH - 10 PARISH STREET, 2:00PM - 4:00PM
+1. **FIRST PARISH CHURCH**
+   - Location: 10 PARISH STREET
+   - Time: 2:00PM - 4:00PM
 
 ### Saturday
-CODMAN SQUARE LIBRARY - 690 WASHINGTON STREET, 2:00PM - 4:00PM
-
-|  | Tuesday | Wednesday | Thursday | Friday | Saturday|
-| --- | --- | --- | --- | --- | --- |
-| Name | LENA PARK CC | VIETAID | HARVARD STREET HEALTH CENTER/UPHAM’S CORNER HEALTH CENTER | FIRST PARISH CHURCH | CODMAN SQUARE LIBRARY |
-| Time | 2:00PM - 4:00PM | 4:00PM - 5:00PM | 2:00PM - 3:30PM / 2:00PM - 4:00PM | 2:00PM - 4:00PM | 2:00PM - 4:00PM |
-| Address | 150 AMERICAN LEGION HIGHWAY | 42 CHARLES STREET | 632 BLUE HILL AVENUE / 500 COLUMBIA ROAD | 10 PARISH STREET | 690 WASHINGTON STREET |
+1. **CODMAN SQUARE LIBRARY**
+   - Location: 690 WASHINGTON STREET
+   - Time: 2:00PM - 4:00PM
 
 ## Roslindale
-BCYF ROSLINDALE - 6 CUMMINS HIGHWAY, Tuesdays 3:00PM - 5:00PM
+1. **BCYF ROSLINDALE**
+   - Location: 6 CUMMINS HIGHWAY
+   - Time: Tuesdays 3:00PM - 5:00PM
 
 ## South Boston
-WEST BROADWAY - 115 ORTON MAROTTA WAY, Tuesdays 2:00PM - 3:30PM
+1. **WEST BROADWAY**
+   - Location: 115 ORTON MAROTTA WAY
+   - Time: Tuesdays 2:00PM - 3:30PM
 
 ## East Boston
-MAVERICK LANDING - 31 LIVERPOOL STREET, Wednesdays 2:00PM - 4:00PM
+1. **MAVERICK LANDING**
+   - Location: 31 LIVERPOOL STREET
+   - Time: Wednesdays 2:00PM - 4:00PM
 
 ## Fenway
--FENWAY COMMUNITY CENTER - 1282 BOYLSTON STREET, Wednesdays 3:30PM - 4:30PM
--FENWAY SYMPHONY PARK - 39 EDGERLY ROAD, Wednesdays 3:30PM - 4:30PM (alternating weeks)
+1. FENWAY COMMUNITY CENTER
+   - Location: 1282 BOYLSTON STREET
+   - Time: Wednesdays 3:30PM - 4:30PM
+2. **FENWAY SYMPHONY PARK**
+   - Location: 39 EDGERLY ROAD
+   - Time: Wednesdays 3:30PM - 4:30PM (alternating weeks)
 
 ## South End
-ST. BOTOLPH HOUSE - 70 ST. BOTOLPH STREET, Thursdays 1:30PM - 3:00PM
+1. **ST. BOTOLPH HOUSE**
+   - Location: 70 ST. BOTOLPH STREET
+   - Time: Thursdays 1:30PM - 3:00PM
 
 ## Roxbury
-AMORY APARTMENTS - 125 AMORY STREET, Wednesdays 2:00PM - 3:30PM (alternating weeks)
-ROUND BUILDING/ROSE BUNTE APARTMENTS - 1990 COLUMBUS AVENUE, Saturdays 2:00PM - 3:30PM
+1. **AMORY APARTMENTS**
+   - Location: 125 AMORY STREET
+   - Time: Wednesdays 2:00PM - 3:30PM (alternating weeks)
+2. **ROUND BUILDING/ROSE BUNTE APARTMENTS**
+   - Location: 1990 COLUMBUS AVENUE
+   - Time: Saturdays 2:00PM - 3:30PM
 
 ## Mattapan
-MATTAPAN HEALTH CENTER- 1575 BLUE HILL AVENUE, Fridays 3:00PM - 5:00PM (alternating weeks) 
+1. **MATTAPAN HEALTH CENTER**
+   - Location: 1575 BLUE HILL AVENUE
+   - Time: Fridays 3:00PM - 5:00PM (alternating weeks)
 
 ## Quincy
-MANET HEALTH CENTER - 110 W. SQUANTUM STREET, Wednesdays 2:30PM - 3:30PM (alternating weeks)
+1. **MANET HEALTH CENTER**
+   - Location: 110 W. SQUANTUM STREET
+   - Time: Wednesdays 2:30PM - 3:30PM (alternating weeks)
 
 ## Stroughton
-STOUGHTON YMCA - 445 CENTRAL STREET: Wednesdays 3:30PM - 4:30PM
+1. **STOUGHTON YMCA**
+   - Location: 445 CENTRAL STREET
+   - Time: Wednesdays 3:30PM - 4:30PM
 
 ## Brockton
-TRINITY BAPTIST CHURCH- 1367 MAIN STREET, Thursdays 2:30PM - 4:00PM (alternating weeks) 
+1. **TRINITY BAPTIST CHURCH**
+   - Location: 1367 MAIN STREET
+   - Time: Thursdays 2:30PM - 4:00PM (alternating weeks)
 
 ## Taunton
-TAUNTON YMCA - 71 COHANNET STREET, Fridays 3:00PM - 4:30PM
+1. **TAUNTON YMCA**
+   - Location: 71 COHANNET STREET
+   - Time: Fridays 3:00PM - 4:30PM
 
 # Fresh Truck
 
