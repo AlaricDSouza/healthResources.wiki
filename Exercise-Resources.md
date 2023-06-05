@@ -39,7 +39,7 @@ Variety of exercise classes including dance, Pilates, kickboxing, and HIIT worko
 
 ## Free Apps:
 1. Nike Run/Nike Training
-- [apple](https://apps.apple.com/us/app/nike-run-club-running-coach/id387771637)
-- [android](https://play.google.com/store/apps/details?id=com.nike.plusgps&hl=en_US&gl=US)
+ - [apple](https://apps.apple.com/us/app/nike-run-club-running-coach/id387771637)
+ - [android](https://play.google.com/store/apps/details?id=com.nike.plusgps&hl=en_US&gl=US)
 2. Couch to 5k
 3. Caliber 
