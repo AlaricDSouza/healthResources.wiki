@@ -789,7 +789,7 @@ Taunton |   |   |   | TAUNTON YMCA   - 71 COHANNET STREET, 3:00PM - 4:30PM | 
 ### Tuesday
 - LENA PARK CC - 150 AMERICAN LEGION HIGHWAY, 2:00PM - 4:00PM
 
-### Wedbesday
+### Wednesday
 - VIETAID - 42 CHARLES STREET, 4:00PM - 5:00PM
 
 ### Thursday
