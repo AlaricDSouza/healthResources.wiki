@@ -26,3 +26,18 @@ Location: [Lots of places!](https://www.bostoncentral.com/events/fitness/p42150.
 # Classes
 
 # Exercise Apps and Videos
+
+## Workout Videos:
+
+[Beachbody Kids Workout] (https://vimeo.com/showcase/6880106)
+
+[FitnessBlender] (https://www.youtube.com/user/FitnessBlender)
+Full body and targeted cardio workouts, educational videos for beginners and pros 
+
+[Popsugar fitness](https://www.youtube.com/@POPSUGARFitness)
+Variety of exercise classes including dance, Pilates, kickboxing, and HIIT workouts 
+
+## Free Apps:
+Nike Run/Nike Training
+Couch to 5k
+Caliber 
