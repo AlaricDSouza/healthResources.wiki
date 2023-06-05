@@ -18,39 +18,6 @@ Times/locations: Please check website for most up-to-date information
 - HARVARD STREET HEALTH CENTER (alternating weeks) - 632 BLUE HILL AVENUE, 2:00PM - 3:30PM
 - UPHAM’S CORNER HEALTH CENTER - 500 COLUMBIA ROAD, 2:00PM - 4:00PM
 
-
-{| class="wikitable"
-|+ Caption
-|-
-! x
-! Tuesday
-! Wednesday
-! Thursday
-! Friday
-! Saturday
-|-
-! Name
-| LENA PARK CC
-| VIETAID
-| HARVARD STREET HEALTH CENTER/UPHAM’S CORNER HEALTH CENTER
-| FIRST PARISH CHURCH
-| CODMAN SQUARE LIBRARY
-|-
-! Time
-| 2:00PM - 4:00PM
-| 4:00PM - 5:00PM
-| 2:00PM - 3:30PM / 2:00PM - 4:00PM
-| 2:00PM - 4:00PM
-| 2:00PM - 4:00PM
-|-
-! Address
-| 150 AMERICAN LEGION HIGHWAY
-| 42 CHARLES STREET
-| 632 BLUE HILL AVENUE / 500 COLUMBIA ROAD
-| 10 PARISH STREET
-| 690 WASHINGTON STREET
-|}
-
 ### Friday
 FIRST PARISH CHURCH - 10 PARISH STREET, 2:00PM - 4:00PM
 
