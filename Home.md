@@ -14,28 +14,7 @@ Description: Community-operated organization that collects surplus produce and s
 
 Times/locations: Please check website for most up-to-date information
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d811c95b-7fff-eb9a-1107-eeb5ae9c7203"><div dir="ltr" style="margin-left:-45pt;" align="left">
-
-  | Tuesday | Wednesday | Thursday | Friday | Saturday
--- | -- | -- | -- | -- | --
-Dorchester | LENA PARK CC - 150 AMERICAN LEGION HIGHWAY, 2:00PM - 4:00PM | VIETAID - 42 CHARLES STREET, 4:00PM - 5:00PM | HARVARD STREET HEALTH CENTER (alternating weeks) - 632 BLUE HILL AVENUE, 2:00PM - 3:30PMUPHAM’S CORNER HEALTH CENTER - 500 COLUMBIA ROAD, 2:00PM - 4:00PM | FIRST PARISH CHURCH - 10 PARISH STREET, 2:00PM - 4:00PM | CODMAN SQUARE LIBRARY - 690 WASHINGTON STREET, 2:00PM - 4:00PM
-Roslindale | BCYF ROSLINDALE - 6 CUMMINS HIGHWAY, 3:00PM - 5:00PM |   |   |   |  
-South Boston | WEST BROADWAY - 115 ORTON MAROTTA WAY, 2:00PM - 3:30PM |   |   |   |  
-East Boston |   | MAVERICK LANDING - 31 LIVERPOOL STREET, 2:00PM - 4:00PM |   |   |  
-Fenway |   | FENWAY COMMUNITY CENTER - 1282 BOYLSTON STREET, 3:30PM - 4:30PMFENWAY SYMPHONY PARK - 39 EDGERLY ROAD, 3:30PM - 4:30PM (alternating weeks) |   |   |  
-South End |   |   | ST. BOTOLPH HOUSE - 70 ST. BOTOLPH STREET, 1:30PM - 3:00PM |   |  
-Roxbury |   | AMORY APARTMENTS - 125 AMORY STREET, 2:00PM - 3:30PM (alternating weeks) |   |   | ROUND BUILDING/ROSE BUNTE APARTMENTS - 1990 COLUMBUS AVENUE, 2:00PM - 3:30PM
-Mattapan |   |   |   | MATTAPAN HEALTH CENTER - (alternating weeks) - 1575 BLUE HILL AVENUE, 3:00PM - 5:00PM |  
-Quincy |   | MANET HEALTH CENTER (alternating weeks) - 110 W. SQUANTUM STREET, 2:30PM - 3:30PM |   |   |  
-Stroughton |   | STOUGHTONSTOUGHTON YMCA - 445 CENTRAL STREET: 3:30PM - 4:30PM |   |   |  
-Brockton |   |   | TRINITY BAPTIST CHURCH (alternating weeks) - 1367 MAIN STREET, 2:30PM - 4:00PM |   |  
-Taunton |   |   |   | TAUNTON YMCA - 71 COHANNET STREET, 3:00PM - 4:30PM |  
-
-</div></b><!--EndFragment-->
-</body>
-</html>
+![](fresh foods.png)
 
 ## Exercise Resources
 
