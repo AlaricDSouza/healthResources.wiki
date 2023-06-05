@@ -42,4 +42,8 @@ Variety of exercise classes including dance, Pilates, kickboxing, and HIIT worko
    - [apple](https://apps.apple.com/us/app/nike-run-club-running-coach/id387771637)
    - [android](https://play.google.com/store/apps/details?id=com.nike.plusgps&hl=en_US&gl=US)
 2. Couch to 5k
-3. Caliber 
+   - [apple](https://apps.apple.com/us/app/couch-to-5k-run-training/id448474423)
+   - [android](https://play.google.com/store/apps/details?id=com.c25k&hl=en_US&gl=US)
+3. Caliber
+   - [apple](https://apps.apple.com/us/app/caliber-strength-training/id1482405410)
+   - [android](https://play.google.com/store/apps/details?id=com.caliberfitness.app&hl=en_US&gl=US)
