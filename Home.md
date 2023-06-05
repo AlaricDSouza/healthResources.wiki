@@ -13,8 +13,8 @@ Description: Community-operated organization that collects surplus produce and s
 [Link to website](https://www.fairfoods.org/)
 
 Times/locations: Please check website for most up-to-date information
+![fresh foods](https://github.com/AlaricDSouza/healthResources/assets/135352412/f754ab43-5cc3-40c0-8b58-fb51031ba816)
 
-![](fresh foods.png)
 
 ## Exercise Resources
 
