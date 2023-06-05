@@ -783,3 +783,43 @@ Taunton |   |   |   | TAUNTON YMCA   - 71 COHANNET STREET, 3:00PM - 4:30PM | 
 </body>
 
 </html>
+
+## Dorchester
+
+### Tuesday
+- LENA PARK CC - 150 AMERICAN LEGION HIGHWAY, 2:00PM - 4:00PM
+
+### Wedbesday
+- VIETAID - 42 CHARLES STREET, 4:00PM - 5:00PM
+
+### Thursday
+- HARVARD STREET HEALTH CENTER (alternating weeks) - 632 BLUE HILL AVENUE, 2:00PM - 3:30PM
+- UPHAM’S CORNER HEALTH CENTER - 500 COLUMBIA ROAD, 2:00PM - 4:00PM
+
+### Friday
+FIRST PARISH CHURCH - 10 PARISH STREET, 2:00PM - 4:00PM
+
+### Saturday
+CODMAN SQUARE LIBRARY - 690 WASHINGTON STREET, 2:00PM - 4:00PM
+
+## Roslindale
+
+## South Boston
+
+## East Boston
+
+## Fenway
+
+## South End
+
+## Roxbury
+
+## Mattapan
+
+## Quincy
+
+## Stroughton
+
+## Brockton
+
+## Taunton
