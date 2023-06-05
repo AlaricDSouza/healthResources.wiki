@@ -10,8 +10,8 @@ Times/locations: Please check website for most up-to-date information
 
 ### Tuesday
 
-**LENA PARK CC**
-Location: [150 AMERICAN LEGION HIGHWAY](https://goo.gl/maps/PzoaFof2ccT9aDXDA)
+**LENA PARK CC**<br />
+Location: [150 AMERICAN LEGION HIGHWAY](https://goo.gl/maps/PzoaFof2ccT9aDXDA)<br />
 Time: 2:00PM - 4:00PM
 
 ### Wednesday
