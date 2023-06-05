@@ -9,7 +9,10 @@ Times/locations: Please check website for most up-to-date information
 ## Dorchester
 
 ### Tuesday
-- LENA PARK CC - 150 AMERICAN LEGION HIGHWAY, 2:00PM - 4:00PM
+
+**LENA PARK CC**
+Location: [150 AMERICAN LEGION HIGHWAY](https://goo.gl/maps/PzoaFof2ccT9aDXDA)
+Time: 2:00PM - 4:00PM
 
 ### Wednesday
 - VIETAID - 42 CHARLES STREET, 4:00PM - 5:00PM
