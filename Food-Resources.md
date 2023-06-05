@@ -59,8 +59,8 @@ TRINITY BAPTIST CHURCH- 1367 MAIN STREET, Thursdays 2:30PM - 4:00PM (alternating
 ## Taunton
 TAUNTON YMCA - 71 COHANNET STREET, Fridays 3:00PM - 4:30PM
 
+# Fresh Truck
 
-#Fresh Truck
 Description: Truck bringing fresh, affordable groceries to neighborhoods across Boston!
 
 [Link to website](https://www.aboutfresh.org/fresh-truck/)
