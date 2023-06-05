@@ -1,6 +1,6 @@
-### Free Gym and Workout
+# Free Gym and Workout
 
-**Planet Fitness**
+## Planet Fitness
 
 Description: Free membership to Planet Fitness
 
@@ -15,7 +15,7 @@ Locations:
 2. [90 River St, Mattapan, MA 02126](https://goo.gl/maps/4ey6NCkoA1eb7XdS9?coh=178573&entry=tt) (4 miles from DotHouse)
 
 
-**Boston Parks Summer Fitness Series**
+## Boston Parks Summer Fitness Series
 
 Description: Free outdoor exercise classes
 
@@ -23,6 +23,6 @@ Time: June 5 to October 1
 
 Location: [Lots of places!](https://www.bostoncentral.com/events/fitness/p42150.php)
 
-### Classes
+# Classes
 
-### Exercise Apps and Videos
+# Exercise Apps and Videos
