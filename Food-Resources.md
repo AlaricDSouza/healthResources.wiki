@@ -1,4 +1,6 @@
-**Fair Foods**
+# Food Resources
+
+## Fair Foods
 
 Description: Community-operated organization that collects surplus produce and sells fresh fruits and vegetables for $2 per bag. 
 
