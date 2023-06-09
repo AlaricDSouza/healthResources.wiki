@@ -16,12 +16,12 @@ Times/locations: Please check website for most up-to-date information
 
 ### Wednesday
 1. **VIETAID**
-   - Location: 42 CHARLES STREET
+   - Location: [42 CHARLES STREET](https://goo.gl/maps/18ZtqkFxWqiKXbhR8)
    - Time: 4:00PM - 5:00PM
 
 ### Thursday
 1. **HARVARD STREET HEALTH CENTER**
-   - Location: 632 BLUE HILL AVENUE
+   - Location: [632 BLUE HILL AVENUE](https://goo.gl/maps/Jy3eSEbd6RrZzW3o9)
    - Time: 2:00PM - 3:30PM (alternating weeks)
 2. **UPHAM’S CORNER HEALTH CENTER**
    - Location: 500 COLUMBIA ROAD
@@ -29,32 +29,32 @@ Times/locations: Please check website for most up-to-date information
 
 ### Friday
 1. **FIRST PARISH CHURCH**
-   - Location: 10 PARISH STREET
+   - Location: [10 PARISH STREET](https://goo.gl/maps/Uh6YApv37kYvyAcx7)
    - Time: 2:00PM - 4:00PM
 
 ### Saturday
 1. **CODMAN SQUARE LIBRARY**
-   - Location: 690 WASHINGTON STREET
+   - Location: [690 WASHINGTON STREET](https://goo.gl/maps/aYCKq9MjBEosKu2C7)
    - Time: 2:00PM - 4:00PM
 
 ## Roslindale
 1. **BCYF ROSLINDALE**
-   - Location: 6 CUMMINS HIGHWAY
+   - Location: [6 CUMMINS HIGHWAY](https://goo.gl/maps/7b7GugH5Ns9scQ1m6)
    - Time: Tuesdays 3:00PM - 5:00PM
 
 ## South Boston
 1. **WEST BROADWAY**
-   - Location: 115 ORTON MAROTTA WAY
+   - Location: [115 ORTON MAROTTA WAY](https://goo.gl/maps/NWFKpS6aX2BbcY4B9)
    - Time: Tuesdays 2:00PM - 3:30PM
 
 ## East Boston
 1. **MAVERICK LANDING**
-   - Location: 31 LIVERPOOL STREET
+   - Location: [31 LIVERPOOL STREET](https://goo.gl/maps/tNJmCWmVS2y22f7X6)
    - Time: Wednesdays 2:00PM - 4:00PM
 
 ## Fenway
 1. FENWAY COMMUNITY CENTER
-   - Location: 1282 BOYLSTON STREET
+   - Location: [1282 BOYLSTON STREET](https://goo.gl/maps/3ENxJmpxmm9DcgyKA)
    - Time: Wednesdays 3:30PM - 4:30PM
 2. **FENWAY SYMPHONY PARK**
    - Location: 39 EDGERLY ROAD
@@ -62,12 +62,12 @@ Times/locations: Please check website for most up-to-date information
 
 ## South End
 1. **ST. BOTOLPH HOUSE**
-   - Location: 70 ST. BOTOLPH STREET
+   - Location: [70 ST. BOTOLPH STREET](https://goo.gl/maps/uKahqxT338QgaUjQ9)
    - Time: Thursdays 1:30PM - 3:00PM
 
 ## Roxbury
 1. **AMORY APARTMENTS**
-   - Location: 125 AMORY STREET
+   - Location: [125 AMORY STREET](https://goo.gl/maps/o41o97DHnD885Fzs8)
    - Time: Wednesdays 2:00PM - 3:30PM (alternating weeks)
 2. **ROUND BUILDING/ROSE BUNTE APARTMENTS**
    - Location: 1990 COLUMBUS AVENUE
@@ -75,27 +75,27 @@ Times/locations: Please check website for most up-to-date information
 
 ## Mattapan
 1. **MATTAPAN HEALTH CENTER**
-   - Location: 1575 BLUE HILL AVENUE
+   - Location: [1575 BLUE HILL AVENUE](https://goo.gl/maps/opM5maXz2ykarQoY6)
    - Time: Fridays 3:00PM - 5:00PM (alternating weeks)
 
 ## Quincy
 1. **MANET HEALTH CENTER**
-   - Location: 110 W. SQUANTUM STREET
+   - Location: [110 W. SQUANTUM STREET](https://goo.gl/maps/SXzSRr5fjNNajexv6)
    - Time: Wednesdays 2:30PM - 3:30PM (alternating weeks)
 
 ## Stroughton
 1. **STOUGHTON YMCA**
-   - Location: 445 CENTRAL STREET
+   - Location: [445 CENTRAL STREET](https://goo.gl/maps/uSRZAHqK6vtCPWf29)
    - Time: Wednesdays 3:30PM - 4:30PM
 
 ## Brockton
 1. **TRINITY BAPTIST CHURCH**
-   - Location: 1367 MAIN STREET
+   - Location: [1367 MAIN STREET](https://goo.gl/maps/gg4THwQeHm74K1iA9)
    - Time: Thursdays 2:30PM - 4:00PM (alternating weeks)
 
 ## Taunton
 1. **TAUNTON YMCA**
-   - Location: 71 COHANNET STREET
+   - Location: [71 COHANNET STREET](https://goo.gl/maps/nHoeTjZkzFGzu4jZ8)
    - Time: Fridays 3:00PM - 4:30PM
 
 # Fresh Truck
