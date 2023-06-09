@@ -24,7 +24,7 @@ Times/locations: Please check website for most up-to-date information
    - Location: [632 BLUE HILL AVENUE](https://goo.gl/maps/Jy3eSEbd6RrZzW3o9)
    - Time: 2:00PM - 3:30PM (alternating weeks)
 2. **UPHAM’S CORNER HEALTH CENTER**
-   - Location: 500 COLUMBIA ROAD
+   - Location: [500 COLUMBIA ROAD](https://goo.gl/maps/dMW23oKgx5VADdJV8)
    - Time: 2:00PM - 4:00PM
 
 ### Friday
@@ -57,7 +57,7 @@ Times/locations: Please check website for most up-to-date information
    - Location: [1282 BOYLSTON STREET](https://goo.gl/maps/3ENxJmpxmm9DcgyKA)
    - Time: Wednesdays 3:30PM - 4:30PM
 2. **FENWAY SYMPHONY PARK**
-   - Location: 39 EDGERLY ROAD
+   - Location: [39 EDGERLY ROAD](https://goo.gl/maps/an7VS4pHHgmwDeGX6)
    - Time: Wednesdays 3:30PM - 4:30PM (alternating weeks)
 
 ## South End
@@ -70,7 +70,7 @@ Times/locations: Please check website for most up-to-date information
    - Location: [125 AMORY STREET](https://goo.gl/maps/o41o97DHnD885Fzs8)
    - Time: Wednesdays 2:00PM - 3:30PM (alternating weeks)
 2. **ROUND BUILDING/ROSE BUNTE APARTMENTS**
-   - Location: 1990 COLUMBUS AVENUE
+   - Location: [1990 COLUMBUS AVENUE](https://goo.gl/maps/vbGTebpJjvrkdMBq9)
    - Time: Saturdays 2:00PM - 3:30PM
 
 ## Mattapan
