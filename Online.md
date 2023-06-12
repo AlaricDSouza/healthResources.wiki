@@ -8,6 +8,7 @@ Discount codes:
 * Supported: 15% discount for people who cannot afford the standard class rate
 * SupportedPlus: 25% discount for people with unstable/inadequate income that sometimes prevents access to food, housing, healthcare
 * WellnessEquity: 50% discount for people that identify as BIPOC as a form of reparations
+
 Online class info:
 * [Schedule](https://www.jpcentreyoga.com/yoga-class-schedule)
 * Livestream classes are hosted on Zoom. After signing up, a link will be emailed to you 45 minutes before the start of class. If you sign up within the 45 minute window, you will receive the emailed link within 1-5 minutes.
@@ -21,8 +22,11 @@ Free on-demand yoga [videos](https://www.corepoweryogaondemand.com/keep-up-your-
 
 # Yoga With Adriene
 Free yoga YouTube classes with workouts of different lengths and skill level
+
 [Yoga for Virtual Learners](https://www.youtube.com/playlist?list=PLui6Eyny-Uzx8YZ3Pw0r6jq6UuwYW61Rj): videos targeted to young people for virtual learning
+
 [Yoga For Kids](https://www.youtube.com/watch?v=vMMRb10LtGM&t=0s)
+
 [All Videos](https://www.youtube.com/@yogawithadriene)
 
 
