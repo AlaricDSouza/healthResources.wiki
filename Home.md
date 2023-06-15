@@ -8,6 +8,6 @@
 
 ## [[Exercise Resources]]
 
-## [[Therapy and Mental Health Resources]]
+## [[Mental Health Resources]]
 
-## [[Contraceptive and Sexual Health Resources]]
+## [[Sexual Health Resources]]
