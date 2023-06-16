@@ -6,14 +6,14 @@
    - Boston Children's Hospital
    - 617-355-2772
 
-3. **CATALYST**
+3. **[CATALYST](https://www.bmc.org/catalyst-clinic)**
    - Boston Medical Center
    - 617-414-6655
 
-4. **ARMS**
+4. **[ARMS](https://www.massgeneral.org/psychiatry/treatments-and-services/addiction-recovery-management-service)**
    - Mass General Hospital
    - 617-643-4699
 
-[Provider Locator](https://findtreatment.gov/)
+[SAHMSA Provider Locator](https://findtreatment.gov/)
 
 [MA Substance Use Hotline](https://helplinema.org/)
