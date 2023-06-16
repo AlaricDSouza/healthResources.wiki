@@ -17,3 +17,5 @@
 [SAHMSA Provider Locator](https://findtreatment.gov/)
 
 [MA Substance Use Hotline](https://helplinema.org/)
+
+[Resources Google Doc From Adolescent Medicine](https://docs.google.com/document/d/1XLelWtAxQbzvogYOjct-a2X1r7RT_Ibhbci34XTRtxo/)
