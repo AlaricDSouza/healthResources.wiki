@@ -13,3 +13,11 @@
 * What's available? gym 
 * [Sign up here!](https://www.boston.gov/departments/boston-centers-youth-families/bcyf-mildred-avenue)
 
+# Boston Parks and Recreation - Ronan Park
+* Address: [40 ALMONT STREET](https://goo.gl/maps/pQCbkyeRey6XYeCa8)
+* Age: no age limit!
+* Cost: Free
+* Date: once a week, ends Aug 29, see website for more details 
+* What's available? zumba
+* [Sign up here!](https://www.boston.gov/calendar/parks-fitness-zumba-carmen)
+
