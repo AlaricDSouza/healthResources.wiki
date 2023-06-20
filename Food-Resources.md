@@ -226,14 +226,14 @@ Open Monday-Friday 10am-4pm
 
 ## Family Food Connections in Jamaica Plain: [Link to website](https://www.childrenshospital.org/patient-resources/family-food-connections)
 
-**Location**
-Inside Mildred C. Hailey Apartments, next to Martha Eliot Health Center
-30 Bickford St.
+**Location**  
+Inside Mildred C. Hailey Apartments, next to Martha Eliot Health Center  
+[30 Bickford St.](https://goo.gl/maps/gwcD7rYuLRXduxfXA)  
 Jamaica Plain, MA 02130
 
-**Hours:**
-Saturday, Sunday, Monday: closed
-Tuesday: noon to 6 p.m.
+**Hours:**  
+Saturday, Sunday, Monday: closed  
+Tuesday: noon to 6 p.m.  
 Wednesday, Thursday, Friday: 11 a.m. to 4 p.m.
 
 **Who can use the Family Food Connections pantry?**
