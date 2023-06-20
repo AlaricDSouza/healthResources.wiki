@@ -224,7 +224,7 @@ Community Food Pantry Hours:
 
 Open Monday-Friday 10am-4pm 
 
-## Family Food Connections in Jamaica Plain: [Link to website] (https://www.childrenshospital.org/patient-resources/family-food-connections)
+## Family Food Connections in Jamaica Plain: [Link to website](https://www.childrenshospital.org/patient-resources/family-food-connections)
 
 **Location**
 Inside Mildred C. Hailey Apartments, next to Martha Eliot Health Center
