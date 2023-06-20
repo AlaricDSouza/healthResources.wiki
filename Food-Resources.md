@@ -222,7 +222,9 @@ Community Food Pantry Hours:
 
 ## Boston Medical Center [Link to website](https://www.bmc.org/nourishing-our-community/preventive-food-pantry)
 
-Open Monday-Friday 10am-4pm 
+* Open Monday-Friday 10am-4pm
+* Must be referred to food pantry by health care provider within BMC system
+* Free recipes and classes open to all: [BMC Teaching Kitchen](https://www.bmc.org/nourishing-our-community/teaching-kitchen)
 
 ## Family Food Connections in Jamaica Plain: [Link to website](https://www.childrenshospital.org/patient-resources/family-food-connections)
 
