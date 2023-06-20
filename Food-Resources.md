@@ -224,5 +224,31 @@ Community Food Pantry Hours:
 
 Open Monday-Friday 10am-4pm 
 
+## Family Food Connections in Jamaica Plain: [Link to website] (https://www.childrenshospital.org/patient-resources/family-food-connections)
+
+**Location**
+Inside Mildred C. Hailey Apartments, next to Martha Eliot Health Center
+30 Bickford St.
+Jamaica Plain, MA 02130
+
+**Hours:**
+Saturday, Sunday, Monday: closed
+Tuesday: noon to 6 p.m.
+Wednesday, Thursday, Friday: 11 a.m. to 4 p.m.
+
+**Who can use the Family Food Connections pantry?**
+* patient families from Boston Children’s at Martha Eliot
+* patient families from Boston Children's Hospital Primary Care Center
+* patient families from Boston Children's Adolescent/Young Adult Medicine
+* patient families in the Celiac Disease Program. The site will feature allergy-friendly and gluten free- foods.
+* residents from the Mildred C. Hailey Apartments and surrounding neighborhood
+
+**Free cooking classes**
+* This site also offers online cooking demonstrations over Zoom once a month.
+* Even if you cannot log on at the time of the class, you will get a link to the class recording by email.
+* Classes will feature recipes using ingredients found in the food packages that families pick up from the site.
+* Spanish interpreters available for class
+* You must register to participate: [Register here](https://bostonchildrens.zoom.us/meeting/register/tJIocOqsqT4vH9XHdKyhEJNkscIir6SwGKXP)
+
 ## City-wide food pantry locator: https://www.boston.gov/departments/food-justice/find-your-food-pantry
 
