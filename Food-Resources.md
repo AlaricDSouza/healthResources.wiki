@@ -245,6 +245,7 @@ Wednesday, Thursday, Friday: 11 a.m. to 4 p.m.
 * patient families in the Celiac Disease Program. The site will feature allergy-friendly and gluten free- foods.
 * residents from the Mildred C. Hailey Apartments and surrounding neighborhood
 
+
 **Free cooking classes**
 * This site also offers online cooking demonstrations over Zoom once a month.
 * Even if you cannot log on at the time of the class, you will get a link to the class recording by email.
@@ -254,3 +255,6 @@ Wednesday, Thursday, Friday: 11 a.m. to 4 p.m.
 
 ## City-wide food pantry locator: https://www.boston.gov/departments/food-justice/find-your-food-pantry
 
+# Boston Medical Center Teaching Kitchen: 
+Kitchen at Boston Medical Center (1 Boston Medical Center Place, Boston, MA 02118) which provides in-person and virtual community cooking classes, recipes, and more. 
+[Link to website](https://www.bmc.org/nourishing-our-community/teaching-kitchen/about-us)
