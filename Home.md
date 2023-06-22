@@ -1,4 +1,4 @@
-# DotHouse Health Resources Wiki
+# Adolescent Health Resources Wiki
 
 [[QR for this webpage|QR]]
 
