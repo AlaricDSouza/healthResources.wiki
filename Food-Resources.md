@@ -8,16 +8,13 @@ Times/locations: Please check website for most up-to-date information
 
 ## Dorchester
 
-### Tuesday
-
 1. **LENA PARK CC**
    - Location: [150 AMERICAN LEGION HIGHWAY](https://goo.gl/maps/PzoaFof2ccT9aDXDA)
-   - Time: 2:00PM - 4:00PM
+   - Time: Tuesdays 2:00PM - 4:00PM
 
-### Wednesday
 1. **VIETAID**
    - Location: [42 CHARLES STREET](https://goo.gl/maps/18ZtqkFxWqiKXbhR8)
-   - Time: 4:00PM - 5:00PM
+   - Time: Wednesdays 4:00PM - 5:00PM
 
 ### Thursday
 1. **HARVARD STREET HEALTH CENTER**
