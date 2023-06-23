@@ -11,7 +11,11 @@
 
 - Your insurance company has lists of therapists. A great first step can be to call the Behavioral Health phone number on your health insurance card and ask to speak to a behavioral health coordinator. Let them know you would like help identifying in-network behavioral health providers who have current or upcoming availability. You can also sort therapists who accept your insurance on many websites, including those listed below and through your insurance's own website.
 - Another great option is to connect with therapists at school. You can call your child's school and ask if they have any behavioral health clinicians on staff or agencies they partner with that they can help connect you to.
-
+- Some important things to consider about the best fit for you include the following:
+  1) Insurance Coverage. Not all therapists accept the same kinds of insurance. Some therapists only accept out-of-pocket or private pay for each visit. Your insurance provider may reimburse some of this.
+  2) Area of Specialty. Therapists can specialize in the types of problems they help with (like anxiety, depression, or ADHD) and/or the type of therapy they provide (i.e. cognitive behavioral therapy).
+  3) Personal Preferences. You may be most comfortable with a therapist of a certain gender, race, age, or background.
+  4) Location. If you prefer in person visits, a location that is easy to get to on a regular basis is essential.
 
 
 ## Resources
