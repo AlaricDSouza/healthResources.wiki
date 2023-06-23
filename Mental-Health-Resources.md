@@ -30,6 +30,19 @@
 
 - Located in every county, these centers support families in several ways, including by helping connect families to mental health services.
 
+### [InnoPsych](https://www.innopsych.com)
+
+- Resource devoted to help finding therapists of color.
+
+### [MBHP](https://www.masspartnership.com/member/FindBHProvider.aspx)
+
+- Database of providers, programs, and services who accept MassHealth insurance.
+- Can call 1-800-495-0086 for assistance over the phone.
+
+### [Psychology Today](https://www.psychologytoday.com/)
+
+- Database with many filters available to help locate a provider.
+
 # Urgent Mental Health Support
 
 ## [Lifeline - 988](https://988lifeline.org)
