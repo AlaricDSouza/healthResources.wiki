@@ -145,41 +145,52 @@ Times/locations: Please check website for most up-to-date information
 
 ## Roxbury: 
 ### Monday: 
- ONLINE PRE-ORDER PICKUP ONLY • Fresh Truck Warehouse
-57 Magazine St, Roxbury 1:00 pm-3:00 pm
+1. Fresh Truck Warehouse
+   - _ONLINE PRE-ORDER PICKUP ONLY_
+   - [57 Magazine St, Roxbury](https://goo.gl/maps/N59nFtyDrkxQLEce9)
+   - Time: 1:00PM-3:00PM
 
 ### Wednesday: 
-OPEN ONLINE PRE-ORDER PICKUP • ABCD Geneva
-198 Geneva Ave, Roxbury, 3:00 pm-5:00 pm
+1. ABCD Geneva
+   - _OPEN ONLINE PRE-ORDER PICKUP_
+   - [198 Geneva Ave, Roxbury](https://goo.gl/maps/T6fayCukBfJgjw4C9)
+   - Time: 3:00PM-5:00PM
 
 ### Thursday: 
-Charles St. AME / ABCD Walnut
-22 Elm Hill Ave, Roxbury
-10:00 am-12:30 pm
+1. Charles St. AME / ABCD Walnut
+   - [22 Elm Hill Ave, Roxbury](https://goo.gl/maps/ZYtUJ4KgVNdgz6xC8)
+   - Time: 10:00AM-12:30PM
 
 ### Saturday: 
-ONLINE PRE-ORDER PICKUP ONLY • Fresh Truck Warehouse
-57 Magazine St, Roxbury, 1:30 pm-3:00 pm
+1. Fresh Truck Warehouse
+   - _ONLINE PRE-ORDER PICKUP ONLY_
+   - 57 Magazine St, Roxbury
+   - Time: 1:30PM-3:00PM
 
 ## East Boston: 
-Monday: 
-ONLINE PRE-ORDER PICKUP • Maverick Square
-177 Sumner St, East Boston, 3:00 pm-5:00 pm
+Monday:
+1. Maverick Square
+   - _ONLINE PRE-ORDER PICKUP ONLY_
+   - 177 Sumner St, East Boston
+   - 3:00PM-5:00PM
 
 ## Brighton: 
-Monday: 
-PSF Community Center
-640 Washington St, Brighton, 3:00 pm-5:00 pm
+Monday:
+1. PSF Community Center
+   - 640 Washington St, Brighton
+   - 3:00PM-5:00PM
 
-## Fenway: 
-Tuesday: 
-Colleges of the Fenway
-25 Evans Way, Boston, 2:00 pm-4:00 pm
+## Fenway:
+Tuesday:
+1. Colleges of the Fenway
+   - 25 Evans Way, Boston
+   - 2:00PM-4:00PM
 
-## Roslindale: 
-Tuesday: 
-Washington Beech Apts
-Beechland Circle, Roslindale, 3:00 pm-5:00 pm
+## Roslindale:
+Tuesday:
+1. Washington Beech Apts
+   - Beechland Circle, Roslindale
+   - 3:00PM-5:00PM
 
 ## South Boston: 
 ### Wednesday: 
