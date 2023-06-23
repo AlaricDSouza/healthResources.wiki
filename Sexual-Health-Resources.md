@@ -15,3 +15,8 @@
 1. [Boston Childrens Hospital Transgender Reproductive Health Service](https://www.childrenshospital.org/programs/transgender-reproductive-health-service)
    - Phone: [617-355-7648](tel:617-355-7648)
 
+2. [BMC CATCH - Child and Adolescent Transgender Center for Health](https://www.bmc.org/transgender-child-adolescent-center)
+   - Phone: [617.414.2663](tel:617.414.2663)
+   - Email: [catchclinic@bmc.org](mailto:catchclinic@bmc.org)
+
+
