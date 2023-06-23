@@ -39,7 +39,7 @@
 
 - Resource devoted to help finding therapists of color.
 
-### [MBHP - Massachusetts Behavioral Health Partnership](https://www.masspartnership.com/member/FindBHProvider.aspx)
+### [Massachusetts Behavioral Health Partnership - MBHP](https://www.masspartnership.com/member/FindBHProvider.aspx)
 
 - Database of providers, programs, and services who accept MassHealth insurance.
 - Can call 1-800-495-0086 for assistance over the phone.
