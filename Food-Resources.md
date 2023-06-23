@@ -135,69 +135,68 @@ Times/locations: Please check website for most up-to-date information
    - Time: Thursdays 10:00AM-12:30PM
 1. Fresh Truck Warehouse
    - _ONLINE PRE-ORDER PICKUP ONLY_
-   - 57 Magazine St, Roxbury
+   - [57 Magazine St, Roxbury](https://goo.gl/maps/QGHU9HfYsoHvpxGw5)
    - Time: Saturdays 1:30PM-3:00PM
 
 ## East Boston
 1. Maverick Square
    - _ONLINE PRE-ORDER PICKUP ONLY_
-   - 177 Sumner St, East Boston
+   - [177 Sumner St, East Boston](https://goo.gl/maps/BZjYFEj92cE96rTN7)
    - Time: Mondays 3:00PM-5:00PM
 
 ## Brighton
 1. PSF Community Center
-   - 640 Washington St, Brighton
+   - [640 Washington St, Brighton](https://goo.gl/maps/jidLDNnR6P9DHYNA8)
    - Time: Mondays 3:00PM-5:00PM
 
 ## Fenway
 1. Colleges of the Fenway
-   - 25 Evans Way, Boston
+   - [25 Evans Way, Boston](https://goo.gl/maps/1aJAt8eiqFi2tvEv7)
    - Time: Tuesdays 2:00PM-4:00PM
 
 ## Roslindale
 1. Washington Beech Apts
-   - Beechland Circle, Roslindale
+   - [Beechland Circle, Roslindale](https://goo.gl/maps/n2i8gW1q1MMiSgtp6)
    - Time: Tuesdays 3:00PM-5:00PM
 
 ## South Boston
 1. West Broadway BHA
-   - 7 Joyce Hayes Way, South Boston
+   - [7 Joyce Hayes Way, South Boston](https://goo.gl/maps/55hw2BfEcCkBFjQT7)
    - Time: Wednesdays 9:30AM-12:30PM
 1. Mary Ellen McCormack
-   - Sterling Square, South Boston
+   - [Sterling Square, South Boston](https://goo.gl/maps/hcqMzQjH868A7HoUA)
    - Time: Thursdays 10:00AM-12:30PM
 
 ## Mission Hill
 1. Mission Park Apts
    - _OPEN FOR ONLINE PRE-ORDER PICKUP_
-   - 2 New Whitney St, Mission Hill
+   - [2 New Whitney St, Mission Hill](https://goo.gl/maps/SJmXg7vodDqgHTEh8)
    - Time: Wednesdays 3:00PM-5:30PM
 
 ## Charlestown
 1. Charlestown BHA
    - _OPEN FOR ONLINE PRE-ORDER PICKUP_
-   - 38 O'Reilly Way, Charlestown
+   - [38 O'Reilly Way, Charlestown](https://goo.gl/maps/STV8UumWpRXyUFE28)
    - Time: Thursdays 2:30PM-5:30PM
 
 ## Hyde Park
 1. Thomas M. Menino YMCA
    - _OPEN FOR ONLINE PRE-ORDER PICKUP_
-   - 1137 River St, Hyde Park
+   - [1137 River St, Hyde Park](https://goo.gl/maps/73x1TRYqerui6afB8)
    - Time: Thursdays 3:00PM-5:00PM
 
 ## Brookline
 1. Village at Brookline
-   - 99 Kent St, Brookline
+   - [99 Kent St, Brookline](https://goo.gl/maps/oC3tSksdvQhfndaM7)
    - Time: Fridays 10:00AM-12:00PM
 
 ## South End
 1. Villa Victoria
    - _OPEN FOR ONLINE PRE-ORDER PICKUP_
-   - 50 Aguadilla St, South End
+   - [50 Aguadilla St, South End](https://goo.gl/maps/6hMuQpqVaKRFtHj99)
    - Time: Fridays 2:30PM-5:30PM
-
 1. Lenox Camden Apts
-   - 3 Kendall St, South End
+   - [3 Kendall St, South End](https://goo.gl/maps/JdZLBfGRpnZmqeJw6)
    - Time: Fridays 3:00PM-5:00PM
 
 # Food pantries
