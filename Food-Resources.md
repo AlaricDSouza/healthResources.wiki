@@ -109,39 +109,39 @@ Times/locations: Please check website for most up-to-date information
 ## Dorchester 
 ### Tuesday: 
 1. Daniel Driscoll-Neponset Health Center
-   - 10 Minot St, Dorchester
-   - 9:30AM-12:00PM
+   - [10 Minot St, Dorchester](https://goo.gl/maps/cAgDN6L4uu5ZYmgs6)
+   - Time: 9:30AM-12:00PM
 
 2. Bowdoin Street Health Center
-   - 230 Bowdoin St, Dorchester
-   - 10:30AM-12:30PM
+   - [230 Bowdoin St, Dorchester](https://goo.gl/maps/hQNVBoyRXA7wHHMz8)
+   - Time: 10:30AM-12:30PM
 
 3. Rainbow ADHC
-   - 95 Freeport St, Dorchester
-   - 10:00AM-12:00PM
+   - [95 Freeport St, Dorchester](https://goo.gl/maps/L6DbB2YXaf2G2h9J7)
+   - Time: 10:00AM-12:00PM
 
 4. Franklin Hill BGCB
-   - 5 Shandon Rd, Dorchester
-   - 2:30PM-4:30PM
+   - [5 Shandon Rd, Dorchester](https://goo.gl/maps/TRuTSSBKBBeZTSLQ7)
+   - Time: 2:30PM-4:30PM
 
 ### Wednesday: 
 1. DotHouse Health Center
-   - 7 Kimball St, Dorchester
-   - 10:00AM-1:00PM
+   - [7 Kimball St, Dorchester](https://goo.gl/maps/EWbCVzNPKTJox9tM6)
+   - Time: 10:00AM-1:00PM
 
 ### Friday: 
 1. Franklin Field BHA
-   - 90 Ames St, Dorchester
-   - 10:30AM-12:30PM
+   - [90 Ames St, Dorchester](https://goo.gl/maps/2ahRB7wUZSsF9bjG8)
+   - Time: 10:30AM-12:30PM
 
 ### Saturday: 
 1. Fields Corner
-   - 1565 Dorchester Ave, Dorchester
-   - 9:30AM-12:00PM
+   - [1565 Dorchester Ave, Dorchester](https://goo.gl/maps/QtaeUTXXPfe8as3M7)
+   - Time: 9:30AM-12:00PM
 
 2. United Housing
-   - 3 Quincy St, Dorchester
-   - 1:00PM-3:00PM
+   - [3 Quincy St, Dorchester](https://goo.gl/maps/1RKH4MBPJy2TQaUY6)
+   - Time: 1:00PM-3:00PM
 
 ## Roxbury: 
 ### Monday: 
