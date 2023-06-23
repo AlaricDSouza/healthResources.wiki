@@ -18,9 +18,9 @@
 
 ### [Mass Behavioral Health Help Line - BHHL](https://www.masshelpline.com)
 
-- Call or text (833) 773-2445 (BHHL)
+- Call or text 1-833-773-2445 (BHHL)
 - Available 24/7
-- Great first step for connecting with a therapist and services in your area and available to you
+- Excellent first step for connecting with a therapist and services in your area. Social workers are available and will be assigned to your case to assist with all aspects of this process.
 - An online database of resources is also available [here] at Network of Care Massachusetts(https://massachusetts.networkofcare.org/mh/index.aspx).
 
 ### [Mass Behavioral Health Help Access Website](https://www.mabhaccess.com)
