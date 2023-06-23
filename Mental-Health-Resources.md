@@ -5,7 +5,7 @@
 - Ask for help. A social worker at your doctor's office can help you connect and think through the right therapist for you.
 - Finding the right therapist may take some time and involve contacting a few therapists to find the right fit.
 - Ask questions. Don't be afraid to ask the therapist questions about themselves and their practice to help find that fit.
-- For urgent mental health support needs, call or text the national crisis and suicide prevention lifeline at 988.
+- For urgent mental health support needs, call or text the national Crisis and Suicide Prevention Lifeline at 988.
 
 ## How to find a therapist
 
@@ -38,3 +38,8 @@
 - Your conversations are free and confidential.
 - Help is available 24/7.
 
+### [The Trevor Project](https://www.thetrevorproject.org)
+
+- Crisis and suicide prevention services focussed on LGBTQ youth.
+- Counselors available 24/7
+- Call 1-866-488-7386, text 678-678, or chat online [here](https://www.thetrevorproject.org)
