@@ -14,8 +14,8 @@
    - Mass General Hospital
    - 617-643-4699
 
-[SAHMSA Provider Locator](https://findtreatment.gov/)
+5. [SAMHSA Provider Locator](https://findtreatment.gov/)
 
-[MA Substance Use Hotline](https://helplinema.org/)
+6. [MA Substance Use Hotline](https://helplinema.org/)
 
-[Resources Google Doc From Adolescent Medicine](https://docs.google.com/document/d/1XLelWtAxQbzvogYOjct-a2X1r7RT_Ibhbci34XTRtxo/)
+7. [Resources Google Doc From Adolescent Medicine](https://docs.google.com/document/d/1XLelWtAxQbzvogYOjct-a2X1r7RT_Ibhbci34XTRtxo/)
