@@ -102,137 +102,137 @@ Description: Truck bringing fresh, affordable groceries to neighborhoods across 
 Times/locations: Please check website for most up-to-date information
 
 ## Dorchester 
-### Tuesday: 
+ 
 1. Daniel Driscoll-Neponset Health Center
    - [10 Minot St, Dorchester](https://goo.gl/maps/cAgDN6L4uu5ZYmgs6)
-   - Time: 9:30AM-12:00PM
+   - Time: Tuesdays 9:30AM-12:00PM
 
 2. Bowdoin Street Health Center
    - [230 Bowdoin St, Dorchester](https://goo.gl/maps/hQNVBoyRXA7wHHMz8)
-   - Time: 10:30AM-12:30PM
+   - Time: Tuesdays 10:30AM-12:30PM
 
 3. Rainbow ADHC
    - [95 Freeport St, Dorchester](https://goo.gl/maps/L6DbB2YXaf2G2h9J7)
-   - Time: 10:00AM-12:00PM
+   - Time: Tuesdays 10:00AM-12:00PM
 
 4. Franklin Hill BGCB
    - [5 Shandon Rd, Dorchester](https://goo.gl/maps/TRuTSSBKBBeZTSLQ7)
-   - Time: 2:30PM-4:30PM
+   - Time: Tuesdays 2:30PM-4:30PM
 
-### Wednesday: 
 1. DotHouse Health Center
    - [7 Kimball St, Dorchester](https://goo.gl/maps/EWbCVzNPKTJox9tM6)
-   - Time: 10:00AM-1:00PM
+   - Time: Wednesdays 10:00AM-1:00PM
 
-### Friday: 
 1. Franklin Field BHA
    - [90 Ames St, Dorchester](https://goo.gl/maps/2ahRB7wUZSsF9bjG8)
-   - Time: 10:30AM-12:30PM
+   - Time: Fridays 10:30AM-12:30PM
 
-### Saturday: 
 1. Fields Corner
    - [1565 Dorchester Ave, Dorchester](https://goo.gl/maps/QtaeUTXXPfe8as3M7)
-   - Time: 9:30AM-12:00PM
+   - Time: Saturdays 9:30AM-12:00PM
 
 2. United Housing
    - [3 Quincy St, Dorchester](https://goo.gl/maps/1RKH4MBPJy2TQaUY6)
-   - Time: 1:00PM-3:00PM
+   - Time: Saturdays 1:00PM-3:00PM
 
 ## Roxbury: 
-### Monday: 
+ 
 1. Fresh Truck Warehouse
    - _ONLINE PRE-ORDER PICKUP ONLY_
    - [57 Magazine St, Roxbury](https://goo.gl/maps/N59nFtyDrkxQLEce9)
-   - Time: 1:00PM-3:00PM
+   - Time: Mondays 1:00PM-3:00PM
 
-### Wednesday: 
 1. ABCD Geneva
    - _OPEN ONLINE PRE-ORDER PICKUP_
    - [198 Geneva Ave, Roxbury](https://goo.gl/maps/T6fayCukBfJgjw4C9)
-   - Time: 3:00PM-5:00PM
+   - Time: Wednesdays 3:00PM-5:00PM
 
-### Thursday: 
 1. Charles St. AME / ABCD Walnut
    - [22 Elm Hill Ave, Roxbury](https://goo.gl/maps/ZYtUJ4KgVNdgz6xC8)
-   - Time: 10:00AM-12:30PM
-
-### Saturday: 
+   - Time: Thursdays 10:00AM-12:30PM
+ 
 1. Fresh Truck Warehouse
    - _ONLINE PRE-ORDER PICKUP ONLY_
    - 57 Magazine St, Roxbury
-   - Time: 1:30PM-3:00PM
+   - Time: Saturdays 1:30PM-3:00PM
 
 ## East Boston: 
-Monday:
+
 1. Maverick Square
    - _ONLINE PRE-ORDER PICKUP ONLY_
    - 177 Sumner St, East Boston
-   - 3:00PM-5:00PM
+   - Time: Mondays 3:00PM-5:00PM
 
 ## Brighton: 
-Monday:
+
 1. PSF Community Center
    - 640 Washington St, Brighton
-   - 3:00PM-5:00PM
+   - Time: Mondays 3:00PM-5:00PM
 
 ## Fenway:
-Tuesday:
+
 1. Colleges of the Fenway
    - 25 Evans Way, Boston
-   - 2:00PM-4:00PM
+   - Time: Tuesdays 2:00PM-4:00PM
 
 ## Roslindale:
-Tuesday:
+
 1. Washington Beech Apts
    - Beechland Circle, Roslindale
-   - 3:00PM-5:00PM
+   - Time: Tuesdays 3:00PM-5:00PM
 
 ## South Boston: 
-### Wednesday: 
-West Broadway BHA
-7 Joyce Hayes Way, South Boston, 9:30 am-12:30 pm
 
-### Thursday: 
-Mary Ellen McCormack Sterling Square, South Boston
-10:00 am-12:30 pm
+1. West Broadway BHA
+   - 7 Joyce Hayes Way, South Boston
+   - Time: Wednesdays 9:30AM-12:30PM
+ 
+1. Mary Ellen McCormack
+   - Sterling Square, South Boston
+   - Time: Thursdays 10:00AM-12:30PM
 
 ## Mission Hill: 
-Wednesday: 
-OPEN FOR ONLINE PRE-ORDER PICKUP • Mission Park Apts
-2 New Whitney St, Mission Hill, 3:00 pm-5:30 pm
+1. Mission Park Apts
+   - _OPEN FOR ONLINE PRE-ORDER PICKUP_
+   - 2 New Whitney St, Mission Hill
+   - Time: Wednesdays 3:00PM-5:30PM
 
-## Charlestown: 
-Thursday: 
-OPEN FOR ONLINE PRE-ORDER PICKUP • Charlestown BHA
-38 O'Reilly Way, Charlestown 2:30 pm-5:30 pm
+## Charlestown:
+1. Charlestown BHA
+   - _OPEN FOR ONLINE PRE-ORDER PICKUP_
+   - 38 O'Reilly Way, Charlestown
+   - Time: Thursdays 2:30PM-5:30PM
 
-## Hyde Park: 
-Thursday: 
-OPEN FOR ONLINE PRE-ORDER PICKUP • Thomas M. Menino YMCA
-1137 River St, Hyde Park 3:00 pm-5:00 pm
+## Hyde Park:
+1. Thomas M. Menino YMCA
+   - _OPEN FOR ONLINE PRE-ORDER PICKUP_
+   - 1137 River St, Hyde Park
+   - Time: Thursdays 3:00PM-5:00PM
 
 ## Brookline: 
-Friday: 
-Village at Brookline
-99 Kent St, Brookline 10:00 am-12:00 pm
+1. Village at Brookline
+   - 99 Kent St, Brookline
+   - Time: Fridays 10:00AM-12:00PM
 
-## South End: 
-### Friday: 
-OPEN FOR ONLINE PRE-ORDER PICKUP • Villa Victoria
-50 Aguadilla St, South End 2:30 pm-5:30 pm
+## South End:
+1. Villa Victoria
+   - _OPEN FOR ONLINE PRE-ORDER PICKUP_
+   - 50 Aguadilla St, South End
+   - Time: Fridays 2:30PM-5:30PM
 
-Lenox Camden Apts
-3 Kendall St, South End, 3:00 pm-5:00 pm
+1. Lenox Camden Apts
+   - 3 Kendall St, South End
+   - Time: Fridays 3:00PM-5:00PM
 
 # Food pantries
 
 ## Dothouse: [Link to website](http://www.dorchesterhouse.org/m/food_pantry.html)
 
-Seniors Food Pantry Hours:
-11:00am-12:00pm every Tuesday
+1. Seniors Food Pantry
+   - Time: Tuesdays 11:00AM-12:00PM
 
-Community Food Pantry Hours:
-8:00am-10:00am every Wednesday
+2. Community Food Pantry
+   - Time: Wednesdays 8:00AM-10:00AM
 
 ## Boston Medical Center [Link to website](https://www.bmc.org/nourishing-our-community/preventive-food-pantry)
 
