@@ -22,9 +22,9 @@
 - Available 24/7
 - Great first step for connecting with a therapist
 
-### [Mass Behavioral Health Help Line](https://www.mabhaccess.com)
+### [Mass Behavioral Health Help Access Website](https://www.mabhaccess.com)
 
-- Helpful resource/database for finding a therapist who takes your insurance
+- Helpful resource/database for finding a therapist who takes your insurance and has availability.
 
 ### [Massachusetts Family Resource Centers](https://www.frcma.org)
 
