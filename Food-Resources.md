@@ -16,23 +16,21 @@ Times/locations: Please check website for most up-to-date information
    - Location: [42 CHARLES STREET](https://goo.gl/maps/18ZtqkFxWqiKXbhR8)
    - Time: Wednesdays 4:00PM - 5:00PM
 
-### Thursday
 1. **HARVARD STREET HEALTH CENTER**
    - Location: [632 BLUE HILL AVENUE](https://goo.gl/maps/Jy3eSEbd6RrZzW3o9)
-   - Time: 2:00PM - 3:30PM (alternating weeks)
-2. **UPHAM’S CORNER HEALTH CENTER**
-   - Location: [500 COLUMBIA ROAD](https://goo.gl/maps/dMW23oKgx5VADdJV8)
-   - Time: 2:00PM - 4:00PM
+   - Time: Thursdays 2:00PM - 3:30PM (alternating weeks)
 
-### Friday
+1. **UPHAM’S CORNER HEALTH CENTER**
+   - Location: [500 COLUMBIA ROAD](https://goo.gl/maps/dMW23oKgx5VADdJV8)
+   - Time: Thursdays 2:00PM - 4:00PM
+
 1. **FIRST PARISH CHURCH**
    - Location: [10 PARISH STREET](https://goo.gl/maps/Uh6YApv37kYvyAcx7)
-   - Time: 2:00PM - 4:00PM
+   - Time: Fridays 2:00PM - 4:00PM
 
-### Saturday
 1. **CODMAN SQUARE LIBRARY**
    - Location: [690 WASHINGTON STREET](https://goo.gl/maps/aYCKq9MjBEosKu2C7)
-   - Time: 2:00PM - 4:00PM
+   - Time: Saturdays 2:00PM - 4:00PM
 
 ## Roslindale
 1. **BCYF ROSLINDALE**
