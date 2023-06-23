@@ -10,6 +10,13 @@
      - Tuesday, Wednesday and Friday: 9:00AM-4:00PM
      - Saturday: 8:30AM-11:30AM
 
+## Sexual Health Counseling and Referral
+
+1. [Sexual Health Counseling & Referral Hotline](https://www.plannedparenthood.org/planned-parenthood-massachusetts/online-health-center/sexual-health-hotline)
+   - Anonymous sexual health counseling including: Birth Control, Emergency Contraception, Sexually Transmitted Infections, Gender Affirming Hormone Therapy, Pregnancy Testing, Pregnancy Options, Abortion Services, Sexual Health and Sexuality
+   - Phone: 617-616-1616
+   - Phone: 800-258-4448 Option #4
+
 ## Transgender Health
 
 1. [Boston Childrens Hospital Transgender Reproductive Health Service](https://www.childrenshospital.org/programs/transgender-reproductive-health-service)
