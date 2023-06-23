@@ -16,11 +16,12 @@
 
 ## Resources
 
-### [Mass Behavioral Health Help Line](https://www.masshelpline.com)
+### [Mass Behavioral Health Help Line - BHHL](https://www.masshelpline.com)
 
-- Call or text (833) 773-2445
+- Call or text (833) 773-2445 (BHHL)
 - Available 24/7
-- Great first step for connecting with a therapist
+- Great first step for connecting with a therapist and services in your area and available to you
+- An online database of resources is also available [here] at Network of Care Massachusetts(https://massachusetts.networkofcare.org/mh/index.aspx).
 
 ### [Mass Behavioral Health Help Access Website](https://www.mabhaccess.com)
 
@@ -34,10 +35,12 @@
 
 - Resource devoted to help finding therapists of color.
 
-### [MBHP](https://www.masspartnership.com/member/FindBHProvider.aspx)
+### [MBHP - Massachusetts Behavioral Health Partnership](https://www.masspartnership.com/member/FindBHProvider.aspx)
 
 - Database of providers, programs, and services who accept MassHealth insurance.
 - Can call 1-800-495-0086 for assistance over the phone.
+
+### 
 
 ### [Psychology Today](https://www.psychologytoday.com/)
 
